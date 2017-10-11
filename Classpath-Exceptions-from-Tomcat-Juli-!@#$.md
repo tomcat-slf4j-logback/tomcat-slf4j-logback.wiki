@@ -1,0 +1,1 @@
+Remember, key to this working is to "Delete $CATALINA_HOME/conf/logging.properties".  If that file is present, regardless of having switched over to tomcat-slf4j-logback, tomcat will try to load classes from their tomcat-juli that will not exist here and stack traces will follow pretty heavily.  Always delete this file!
